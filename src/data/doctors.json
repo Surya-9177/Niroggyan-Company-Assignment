@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Asha Sharma",
+    "specialization": "Cardiologist",
+    "image": "/assets/doctor1.jpg",
+    "availability": "Available Today"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Rahul Mehta",
+    "specialization": "Dermatologist",
+    "image": "/assets/doctor2.jpg",
+    "availability": "Fully Booked"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Neha Gupta",
+    "specialization": "Pediatrician",
+    "image": "/assets/doctor3.jpg",
+    "availability": "On Leave"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Arjun Verma",
+    "specialization": "Orthopedic",
+    "image": "/assets/doctor4.jpg",
+    "availability": "Available Today"
+  }
+]
